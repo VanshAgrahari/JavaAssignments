@@ -1,0 +1,37 @@
+4. Section A — Quick Theory | 15 Marks
+
+Answer briefly. 3 marks each.
+
+1. What is the difference between a process and a thread?
+
+Answer: Process is a running instance of application while thread is a lightweight unit of execution inside process
+ex: Restaurant is a process which each worker working inside it is thread;
+
+2. What is the difference between start() and run()?
+
+Answer: start() is a method use to start thread. while run() is normal method inside class.
+class mythread extends Thread
+{
+    @Override
+    public void run()
+    {
+      System.out.println("This is my thread")
+    }
+}
+
+mythread obj=new mythread();
+obj.start()  ->  it will create new thread;
+obj.run()   ->it will normally execute run method inside class
+
+3. What is a race condition?
+
+Answer:A race condition is a condition occured when multiple threads try to acess the same shared resource due to which leads to wrong result.
+
+
+4. What is the purpose of synchronized?
+
+Answer: synchronized is used to prevent race condition. it prevents to execute two different threads at same time.It prevents the two different threads to enter inside critical section
+
+5. Does volatile make count++ thread-safe? Explain why or why not.
+
+Answer: No, because volatile only make the variable visibility. but if let say two threads read the variable at same time and update it at same time then it will again leads to wrong result;
