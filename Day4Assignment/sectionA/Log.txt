@@ -1,0 +1,10 @@
+INFO Application started
+INFO User logged in
+WARNING Disk usage is high
+ERROR Database connection failed
+INFO Retrying connection
+ERROR Connection timeout
+INFO User logged out
+WARNING Memory usage is high
+ERROR Service unavailable
+INFO Application stopped

@@ -1,0 +1,25 @@
+1. What is the difference between Input and Output in Java I/O?
+
+Answer: Input means data coming into Java program from file,keyboard,network.and output means data going outside of java program from file,network
+
+2. What is the difference between byte streams and character streams? Give one example use case for each.
+
+Answer: byte stream is used for binary data means data which is stored in bytes while character streams are used for character data .
+Byte stream ex: image,pdf,music  Clases: InputStrem,OutputStream
+Character streams ex: .txt,.json,.csv,.java  Classes: FileReader,FileWriter
+
+3. What is the purpose of BufferedReader?
+
+Answer: BufferedReader is used for reading 1 line at a time. It is basically used to increase performance by
+saving time .
+
+4. What does try-with-resources do, and why is it useful?
+
+Answer: Java automatically closes all resources after leaving try block.in case of file we dont manually close file.
+Java implement Autocloseable when try block finishes.
+
+5. What is the difference between File and Path/Files in modern Java?
+
+Answer:File is a older API for representing files and directories.
+Path is modern api for representing filesystem paths.
+Files provide method to perform opn like reading, writing,deleting,copying,creting files,directories.
