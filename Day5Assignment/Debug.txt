@@ -1,0 +1,44 @@
+1: public class Demo {
+
+    public static void main(String[] args) {
+
+        String s1 = "Java";
+        String s2 = "Java";
+
+        System.out.println(s1 == s2);   //true because (==) operator compares the reference. and in this case due to string pool both will point to same thing.
+    }
+}
+
+2: public class Demo {
+
+    public static void main(String[] args) {
+
+        String s1 = new String("Java");
+        String s2 = new String("Java");
+
+        System.out.println(s1 == s2);  false  both are two different references
+        System.out.println(s1.equals(s2)); true  both values are same
+    }
+}
+
+3: class Student {
+
+}
+
+public class Demo {
+
+    public static void main(String[] args) {
+
+        Student s = new Student();
+
+        s = null;
+
+        System.gc();
+
+        System.out.println("Finished");
+    }
+}
+
+Is the object eligible for Garbage Collection?  yes because now s is not pointing to any object. noone is refeerencing to sudent object in heap.
+Will GC definitely execute?  no, it does not guarantee that it will definitely execute garbage collection. it is just a suggestion
+Explain your answer.

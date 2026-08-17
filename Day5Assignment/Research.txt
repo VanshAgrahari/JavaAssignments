@@ -1,0 +1,25 @@
+Part 4 – Research Task (15 Marks)
+Research the following topics (2–3 paragraphs each):
+What is HTTPS?
+HTTPS is a combination of http and tsl.http defines set of rules through which connection is established between client and server .
+TSL: it provides end to end encryption between client and server.
+Hyper text transfer protocol secure
+
+
+Difference between SSL and TLS.
+SSL : Secure socket layer. older than TLS,weaker security
+TLS:   Transport layer security,more secure, comes after deprecating ssl
+
+What is a Root Certificate?
+Root certificate is a certificate belonging to trusted certificate authority(CA).Our OS has also various trusted root certificates. our os certificate and root certificate connect via certificate chain.
+
+What is a Keystore in Java?
+A Keystore is a file/database used by Java to store cryptographic keys and certificates.
+It can contain things like:
+Private keys
+Public-key certificates
+Certificate chains
+
+
+What is TrustStore?
+A TrustStore is used to store certificates of entities that Java trusts.When java application connect to https server . java receives server's certificate.

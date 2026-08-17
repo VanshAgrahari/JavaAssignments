@@ -1,0 +1,79 @@
+                                                                RSA encryption
+
+What is RSA encryption?
+RSA stands for Rivest Shamir Adleman .RSA encryption is a asymmetric encryption .It have 2 keys public key and private key.Genearlly used for securing communication ,digital signature .
+
+What are Public Key and Private Key?
+Public key and private key concept comes under asymmetric encryption. public key is shared to everyone while private key is not shared and kept only by receiver of msg.
+
+Why are two keys required instead of one?
+because if only one key is used for both encryption as well as decryption then there is a high chance that attacker might steal or make data corrupt.
+while if there are 2 keys then it is difficult for attacker to decrypt the data,which can only be done by using private key.
+
+What is the difference between symmetric and asymmetric encryption?
+Symmetric Encryption: Only 1 key is there which is used for both encryption as well as for decryption.ex AES,DES
+Asymmetric Encryption: 2 keys are used .public key and private key is used for encryption and decryption.More safe ex RSA
+
+Mention three real-world applications of RSA.
+Digital signature,HTTPS(TLS),Securing Email
+
+                                                                 Certificates
+What is a Digital Certificate?
+Digital certificate are used to verify that particular public key belongs to actual that website or not.
+browser -> request server for response ->server responses -> now browser need to verify that particular response comes from that server or  not.by checking digital certificate.
+
+What information does a certificate contain?
+It contains various information : public key,Issuer(CA who issue it),subject,validity period,CA's digital signature.
+
+What is a Certificate Authority (CA)?
+Certificate Authority is trusted authority who issues digital certificate. it verifies a particular website/domain then issues a certificate.
+
+Why can't anyone generate their own certificate for public trust?
+We can generate but it will not be of public trust because it does not contains CA signature.Browser wont trust it.
+
+What is a Self-Signed Certificate?
+Self signed Certificate is a certificate signed by same authority who creates it not by certified authority.Genrally used for testing ,internal works etc
+
+
+
+                                                                 SSL/TLS
+
+What is SSL?
+SSL is security socket layer which provides end to end encryption between client(browser) and server(website).It provides authenticity,integrity. Now it has been replaced by TLs
+
+What is TLS?
+TLS is Transport security layer similar to ssl. but is more secure than ssl.
+
+Why is HTTPS secure?
+B/c it uses TSL HTTPs: HTTP+TSL
+
+Explain the SSL Handshake in your own words.
+1: browser contacts the server
+2:server provides digital certificate
+3: browser verify certificate
+4:both establish a shared session key
+5:now actual encrypted communication (Symmetric encryption) starts.
+
+
+What happens if a website's certificate has expired?
+If a certificate gets expire then that website is no longer valid to run on browser. It will show your connection is not private. Browser try to prevent to getaccess to that website.
+
+                                                                   Java Memory Management (5 Marks)
+
+
+What are Stack Memory and Heap Memory?
+These memory are proivided by JVM. JVM has various types of area which stores various types of things such as method area ,stack memory,heap memory,program counter.
+Stack memory stores local variables,method calls etc.
+each thread has its own stack memory.
+
+Where are Objects stored?
+Objects are stored in heap memory.
+
+Where are Local Variables stored?
+Local variables are stored in stack memory.
+
+What is Garbage Collection?
+Garbage collection is a process of removing unreachable objects from memory.It helps to clear up the space and increase performance  of the system.
+
+What causes Memory Leaks in Java?
+memory leaks occured due to the reason that some object has been referenced but never uses in future and it can also not be removed from heap.
